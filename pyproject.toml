@@ -1,0 +1,16 @@
+[project]
+name = "qa-login-practice-app"
+version = "0.1.0"
+description = "QA Login Practice App for learning UI and API testing"
+requires-python = ">=3.11"
+authors = [
+    { name = "QA Practice Maintainers", email = "maintainers@example.com" }
+]
+dependencies = [
+    "Flask==3.0.3",
+    "flask_sqlalchemy==3.1.1",
+    "psycopg[binary,pool]==3.1.18",
+    "werkzeug==3.0.6",
+    "flask_swagger==0.2.14",
+    "python-dotenv==1.0.1",
+]

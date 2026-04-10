@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+<div class="card-shell">
+    <h2 class="page-heading">Вход в систему</h2>
+    <p class="helper-text">Введите учетные данные, чтобы открыть страницу с деталями пользователя.</p>
+
+    <form action="/login" method="post">
+        <div class="form-panel">
+            <div class="mb-3">
+                <label for="username" class="form-label">Логин</label>
+                <div class="input-wrap">
+                    <input type="text" class="form-control" id="username" name="username" placeholder="Например, admin">
+                </div>
+            </div>
+            <div>
+                <label for="password" class="form-label">Пароль</label>
+                <div class="input-wrap">
+                    <input type="password" class="form-control" id="password" name="password" placeholder="Введите пароль">
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 loginClass">Войти</button>
+    </form>
+</div>
+{% endblock %}

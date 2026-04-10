@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Login failed{% endblock %}
+
+{% block content %}
+<div class="card-shell error-shell" role="alert">
+    <h2 class="page-heading error-title">Вход не выполнен</h2>
+    <p class="helper-text">Проверьте имя пользователя и пароль, затем повторите попытку.</p>
+    <a href="/login" class="btn btn-primary w-100">Вернуться к форме входа</a>
+</div>
+{% endblock %}

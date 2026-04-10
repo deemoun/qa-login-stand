@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Доступ ограничен{% endblock %}
+
+{% block content %}
+<div class="card-shell error-shell">
+    <h2 class="page-heading error-title">Вы заблокированы. Обратитесь к администратору</h2>
+    <div class="logout-wrap">
+        <a href="/logout" class="btn btn-outline-danger">Выйти</a>
+    </div>
+</div>
+{% endblock %}

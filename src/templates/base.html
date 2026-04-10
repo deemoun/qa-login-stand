@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My App{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+<div class="app-shell">
+    <main class="app-layout">
+        <section class="app-hero">
+            <h1 class="app-title">QA Login Practice App</h1>
+            <p class="app-subtitle">Практический стенд для тестирования UI и API.</p>
+            <p class="api-link">Документация API: <a href="/docs">/docs</a></p>
+        </section>
+
+        <section class="content-center">
+            <div class="content-column">
+                {% block content %}
+                {% endblock %}
+            </div>
+        </section>
+    </main>
+</div>
+</body>
+</html>
