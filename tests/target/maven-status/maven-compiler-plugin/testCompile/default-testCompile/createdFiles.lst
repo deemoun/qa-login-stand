@@ -1,0 +1,8 @@
+com/qa/pages/LoginPage.class
+com/qa/pages/BasePage.class
+com/qa/tests/LoginTests.class
+com/qa/pages/UserDetailsPage.class
+com/qa/utils/ApiUtils.class
+com/qa/pages/LoginFailedPage.class
+com/qa/tests/BaseTest.class
+com/qa/utils/WaitUtils.class

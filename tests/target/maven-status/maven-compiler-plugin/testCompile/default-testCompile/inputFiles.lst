@@ -1,0 +1,10 @@
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/tests/LoginTests.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/tests/BaseTest.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/pages/LoginFailedPage.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/pages/LoginPage.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/utils/ApiUtils.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/utils/WaitUtils.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/pages/UserDetailsPage.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/utils/DriverFactory.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/utils/TestUtils.java
+/home/deemounus/Programming/qa-learn-stand/tests/src/test/java/com/qa/pages/BasePage.java
